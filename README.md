@@ -22,4 +22,6 @@ This project examines factors associated with BMI categories among Indian women 
 The analysis uses DHS-7/NFHS-5 data. The original dataset is not included in this repository.
 
 ## Files
-- `obesity_analysis.do` – Stata code used for data preparation and analysis.
+
+- `Obesity_Project_Explanation.docx` – Project methodology, statistical methods and overview.
+- Stata analysis code – To be added.
